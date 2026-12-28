@@ -1,0 +1,32 @@
+.env
+.env.local
+.env.*
+!.env.example
+.venv/
+*.log
+*.pem
+*.key
+*.pfx
+*.tsbuildinfo
+*.local
+venv/
+__pycache__/
+node_modules/
+.next/
+.clerk/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Node
+node_modules/
+.next/
+out/
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db

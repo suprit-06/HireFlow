@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pdfplumber
+google-genai>=1.50,<3
+supabase
+python-dotenv
+python-multipart
+pydantic>=2.7,<3
+reportlab>=4.2,<5
+python-docx>=1.1,<2
+pillow>=13.0
+PyJWT[crypto]>=2.15.1,<3

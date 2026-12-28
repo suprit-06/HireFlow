@@ -1,0 +1,50 @@
+.account-links {display:flex;align-items:center;justify-self:end;gap:20px;font-size:14px;font-weight:650;}
+.account-links>a {display:flex;align-items:center;min-height:42px;}
+.account-links>a:hover {color:var(--peach);}
+.profile-link {gap:10px;}
+.account-avatar {border-radius:50%;object-fit:cover;display:grid;place-items:center;width:32px;height:32px;
+  background:linear-gradient(150deg,#ffdbb4,#ff994e 60%,#cf5a28);color:#291605;font-weight:750;font-size:13px;}
+.profile-link .account-name {overflow:hidden;white-space:nowrap;text-overflow:ellipsis;max-width:100px;}
+.access-page {
+  width:min(1120px,90%);margin:auto;min-height:calc(100svh - var(--nav));padding:42px 0 78px;
+  display:grid;grid-template-columns:1.16fr 1fr;align-items:center;gap:6%;
+}
+.access-intro {
+  position:relative;isolation:isolate;overflow:hidden;padding:clamp(32px,4vw,60px);
+  min-height:clamp(560px,72vh,720px);border-radius:28px;border:1px solid var(--hair);
+  background:linear-gradient(#15151c 31%,transparent 64%),url('/profile-cover.webp') 59% bottom/auto 68% no-repeat,#15151c;
+}
+.access-intro h1 {font-size:clamp(40px,4.45vw,65px);line-height:1.06;letter-spacing:-.06em;font-weight:590;margin:20px 0;}
+.access-intro>p:last-child {color:#c7c6ce;max-width:375px;line-height:1.65;}
+.access-form {display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;min-width:0;}
+.access-form .cl-rootBox,.access-form .cl-cardBox {min-width:0;width:min(100%,400px);}
+.account-loading {color:var(--silver);padding:40px;text-align:center;}
+@media(max-width:920px) {
+  .account-links {gap:12px;}
+  .access-page {grid-template-columns:1fr;gap:22px;max-width:470px;padding:20px 0 52px;}
+  .access-intro {min-height:0;border:none;border-radius:16px;padding:24px;background:linear-gradient(90deg,#0e0f16ef,transparent),url('/profile-cover.webp') 65% 48%/cover;}
+  .access-intro h1 {font-size:34px;margin:0;}
+  .access-intro p {display:none;}
+}
+@media(max-width:850px) {
+  .account-links {grid-column:2;grid-row:1;font-size:13px;}
+}
+@media(max-width:470px) {
+  .access-intro h1 {font-size:clamp(26px,7.3vw,32px);}
+  .access-intro {padding:20px;background-position:54% 48%;}
+  .access-form .cl-card {padding-inline:20px;}
+  .access-form .cl-footer {padding-inline:10px;}
+  .access-form .cl-footerAction {padding-inline:0;flex-wrap:wrap;justify-content:center;}
+  .access-form .cl-footerActionLink {white-space:nowrap;}
+  .access-form .cl-headerTitle {font-size:22px;}
+}
+@media(max-width:420px) {
+  .nav-inner {gap:6px;}
+  .account-links .nav-action {padding-inline:10px;}
+  .profile-link .account-name {max-width:75px;}
+}
+@media(max-width:355px) {
+  .nav-inner .wordmark {font-size:18px;gap:4px;}
+  .nav-inner .wordmark svg {width:23px;}
+  .account-links {gap:8px;}
+}

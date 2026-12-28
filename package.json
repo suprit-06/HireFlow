@@ -1,0 +1,18 @@
+{
+  "name": "hireflow",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": ">=22.18.0" },
+  "scripts": {
+    "dev": "npm --prefix frontend run dev",
+    "api": "uv run --no-project --directory backend python -m uvicorn main:app --host 127.0.0.1 --port 8000 --no-access-log",
+    "build": "npm --prefix frontend run build",
+    "start": "npm --prefix frontend start",
+    "test": "node --test frontend/tests/jobs.test.mjs && uv run --no-project --directory backend python -m unittest discover",
+    "check:secrets": "node scripts/check-secrets.mjs",
+    "check:browser": "node frontend/tests/browser-security.mjs",
+    "check:release": "node scripts/check-release.mjs",
+    "audit:deps": "npm --prefix frontend audit && uvx pip-audit -r backend/requirements.lock --disable-pip --require-hashes --progress-spinner off",
+    "check": "npm test && npm run build && npm run check:secrets && npm run audit:deps"
+  }
+}
